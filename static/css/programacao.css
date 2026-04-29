@@ -1,0 +1,161 @@
+/* --- Seção Programação --- */
+
+.schedule-banner {
+  height: 40vh;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+.overlay-dark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    rgba(0, 31, 63, 0.9) 0%,
+    rgba(0, 0, 0, 0.4) 100%
+  );
+  z-index: 1;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+  padding: 20px;
+}
+
+.title-schedule {
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.schedule-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 900px;
+  margin: -50px auto 0 auto;
+  position: relative;
+  z-index: 3;
+  padding-bottom: 50px;
+}
+
+.schedule-day-card {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 350px; /* Altura fixa para scroll interno */
+  width: 100%;
+  transition: transform 0.3s ease;
+}
+
+.card-header {
+  background: #001f3f;
+  color: white;
+  padding: 15px 25px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.schedule-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  overflow-y: auto;
+  flex-grow: 1;
+}
+
+/* Custom Scrollbar */
+.schedule-list::-webkit-scrollbar {
+  width: 6px;
+}
+.schedule-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.schedule-list::-webkit-scrollbar-thumb {
+  background: #007bff;
+  border-radius: 10px;
+}
+
+.schedule-list li {
+  padding: 15px 25px;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.schedule-list .time {
+  min-width: 70px;
+  font-weight: 700;
+  color: #007bff;
+}
+
+.schedule-list .show {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Estado Ativo (Injetado pelo JS) */
+.schedule-list li.active-now {
+  background-color: #f0f7ff;
+  border-left: 5px solid #ff4757; /* Destaque vermelho */
+}
+
+.on-air-badge {
+  margin-left: auto;
+  background: #ff4757;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 4px 10px rgba(255, 71, 87, 0.3);
+}
+
+/* Animação do Ícone do Satélite */
+.on-air-badge i {
+  animation: pulse-red 1.5s infinite;
+}
+
+@keyframes pulse-red {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .schedule-grid {
+    margin-top: 20px;
+    padding: 0 15px 40px 15px;
+  }
+  .schedule-day-card {
+    height: 320px;
+  }
+}

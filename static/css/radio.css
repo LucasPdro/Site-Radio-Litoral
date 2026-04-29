@@ -1,0 +1,97 @@
+/* --- Seção Sobre & História --- */
+.bg-white {
+  background-color: #ffffff;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 80px;
+  align-items: center;
+  margin-bottom: 100px;
+}
+
+.title-large {
+  font-size: 4.5rem;
+  color: var(--primary-blue);
+  font-weight: 800;
+  line-height: 0.9;
+  margin-bottom: 30px;
+}
+
+.content-story p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 20px;
+  text-align: justify;
+}
+
+/* Imagem Principal com Decoração */
+.about-image {
+  position: relative;
+}
+
+.img-main {
+  width: 100%;
+  height: auto;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  position: relative;
+  z-index: 2;
+}
+
+.image-border-deco {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  width: 100%;
+  height: 100%;
+  border: 3px solid var(--accent-blue);
+  border-radius: 30px;
+  z-index: 1;
+}
+
+/* --- linha --- */
+.team-section {
+  padding-top: 80px;
+  border-top: 1px solid #eee;
+}
+
+
+/* Responsividade para a Seção Sobre */
+@media (max-width: 992px) {
+  .about-grid {
+    /* Transforma as duas colunas em uma só */
+    grid-template-columns: 1fr; 
+    gap: 40px;
+    margin-bottom: 60px;
+  }
+
+  .about-text {
+    /* Garante que o texto venha DEPOIS da imagem */
+    order: 2; 
+  }
+
+  .about-image {
+    /* Garante que a imagem venha ANTES do texto */
+    order: 1; 
+    margin-bottom: 20px;
+  }
+
+  .title-large {
+    font-size: 3rem; /* Diminui o título no mobile para não vazar */
+    line-height: 1;
+  }
+
+  .content-story p {
+    text-align: left; /* Justificado no mobile às vezes fica com espaços estranhos */
+    font-size: 1rem;
+  }
+  
+  .image-border-deco {
+    /* Ajusta a bordinha decorativa para não sumir na lateral */
+    top: -10px;
+    right: -10px;
+  }
+}

@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta property="og:type" content="website">
+    <meta property="og:url" content="https://seusite.com.br/"> <meta property="og:title" content="Litoral FM 96.1 | A Rádio que Toca Você">
+    <meta property="og:description" content="Sintonize na rádio que todo mundo curte! Ouça ao vivo, confira a programação e as últimas notícias de Pernambuco.">
+    <meta property="og:image" content="https://seusite.com.br/static/img/brand_litoralfm96.png"> <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Litoral FM 96.1">
+    <meta name="twitter:description" content="A melhor música e informação de Pernambuco em 96.1 MHz.">
+    <meta name="twitter:image" content="https://seusite.com.br/static/img/brand_litoralfm96.png">
+    <title>Litoral FM 96.1 | A Rádio que Toca Você</title>
+    <link rel="icon" type="image/png" href="/static/img/logo.png" />
+    <link rel="stylesheet" href="/static/css/style.css" />
+    <link rel="stylesheet" href="/static/css/radio.css" />
+    <link rel="stylesheet" href="/static/css/programacao.css" />
+    <link rel="stylesheet" href="/static/css/noticias.css" />
+    <link rel="stylesheet" href="/static/css/whatsflutuante.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img src="/static/img/brand_litoralfm96.png" alt="Logo" />
+      </div>
+
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#sobre">A Rádio</a></li>
+        <li><a href="#programacao">Programação</a></li>
+        <li><a href="#noticias">Notícias</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+
+      <div class="social-header">
+        <a
+          href="https://www.instagram.com/radiolitoralbarreiros/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon insta"
+        >
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a
+          href="https://www.facebook.com/radiolitoralbarreiros/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon face"
+        >
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a
+          href="https://www.tiktok.com/@radiolitoralbarreiros/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon tiktok"
+        >
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a
+          href="https://x.com/litoralfm96"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-icon twitter"
+        >
+          <i class="fab fa-twitter"></i>
+        </a>
+      </div>
+    </nav>
+    <section id="inicio" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <span class="badge">
+          <i class="fas fa-broadcast-tower"></i> No Ar Agora
+        </span>
+
+        <h1 id="programacao-atual">Carregando...</h1>
+
+        <p>A Rádio que todo mundo curte!</p>
+
+        <div class="main-player-card">
+          <audio
+            id="radioPlayer"
+            src="https://shout35.crossradio.com.br:24090/1"
+          ></audio>
+
+          <button id="masterPlay" class="play-btn">
+            <i class="fas fa-play"></i>
+          </button>
+
+          <div class="player-controls">
+            <div class="wave-container">
+              <div class="stroke"></div>
+              <div class="stroke"></div>
+              <div class="stroke"></div>
+              <div class="stroke"></div>
+              <div class="stroke"></div>
+              <div class="stroke"></div>
+            </div>
+
+            <div class="volume-wrapper">
+              <i class="fas fa-volume-up" id="vol-icon"></i>
+              <input
+                type="range"
+                id="volume-control"
+                class="volume-slider"
+                min="0"
+                max="1"
+                step="0.01"
+                value="0.8"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="sobre" class="section-padding bg-white">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <span class="category">Nossa História</span>
+            <h2 class="title-large">A RÁDIO</h2>
+            <div class="content-story">
+              <p>
+                Em 12 de Março de 1988, a população de Barreiros e cidades
+                próximas começaram a receber o sinal 96.1 da Rádio Litoral FM.
+                Foi em 23 de Junho de 1988, que a emissora obteve sua outorga.
+                Quase quatro meses depois, a Rádio Litoral FM, entrou em fase
+                experimental e foi inaugurada no mês seguinte.
+              </p>
+              <p>
+                Hoje em dia, com transmissão em tempo real, via site ou pelo
+                nosso aplicativo, a Litoral FM, possibilita aos ouvintes, de
+                todo o mundo, a audição de nossa variada programação que além de
+                incluir músicas dos mais variados gêneros, engloba,
+                entretenimento, informação, prestação de serviço, apoio
+                cultural, campanhas de cunho social e humanitário, e de
+                evangelização.
+              </p>
+              <p>
+                Distante a 100 km do Recife e a 130 km de Maceió, estamos
+                localizados entre o Litoral Sul de Pernambuco e Litoral Norte de
+                Alagoas, região da agricultura, pesca e turismo. Sempre
+                acreditamos que um dia iríamos ter nosso lugar ao sol com o
+                crescimento da região.
+              </p>
+            </div>
+          </div>
+
+          <div class="about-image">
+            <div class="image-border-deco"></div>
+            <img
+              src="/static/img/RDIO-1024x559.jpg"
+              alt="Estúdio Litoral FM"
+              class="img-main"
+            />
+          </div>
+        </div>
+<div class="team-section app-download-banner">
+    <div class="banner-wrapper">
+        <img src="/static/img/Sintonize Em Nossa Rádio FM Moderno Roxo E Amarelo Banner Para Ambientes Externos.png" 
+             alt="Baixe o App Litoral FM" class="img-app-main banner-troca">
+        
+        <div class="app-links-overlay">
+            <div class="store-buttons">
+                <a href="https://play.google.com/store/apps/details?id=radio.litoral&hl=pt_BR" target="_blank" class="store-link">
+                    <img src="/static/img/google-play-logo-android-5.png" alt="Google Play">
+                </a>
+                <a href="https://apps.apple.com/br/app/r%C3%A1dio-litoral-fm/id6743092153" target="_blank" class="store-link">
+                    <img src="/static/img/download-app-store (1).png" alt="App Store">
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+    </section>
+    <section id="programacao">
+      <div
+        class="schedule-banner"
+        style="
+          background-image: url(&quot;/static/img/Banner-programação.jpg.jpeg&quot;);
+        "
+      >
+        <div class="overlay-dark"></div>
+        <div class="container banner-content">
+          <span class="category">Sintonize com a gente</span>
+          <h2 class="title-schedule">Nossa Programação</h2>
+          <p>Os melhores horários, os melhores locutores.</p>
+        </div>
+      </div>
+
+      <div class="schedule-content section-padding">
+        <div class="container">
+          <div class="schedule-grid">
+            <div class="schedule-day-card">
+              <div class="card-header">
+                <i class="fas fa-calendar-alt"></i>
+                <h3>Segunda a Sexta</h3>
+              </div>
+              <ul class="schedule-list">
+                <li>
+                  <span class="time">00:00</span
+                  ><span class="show">Madrugada Litoral</span>
+                </li>
+                <li>
+                  <span class="time">04:00</span
+                  ><span class="show">Litoral No Forró</span>
+                </li>
+                <li>
+                  <span class="time">06:00</span
+                  ><span class="show">Um Culto em seu lar</span>
+                </li>
+                <li>
+                  <span class="time">07:00</span
+                  ><span class="show">Litoral Notícias</span>
+                </li>
+                <li>
+                  <span class="time">08:00</span
+                  ><span class="show">Vitrola Litoral</span>
+                </li>
+                <li>
+                  <span class="time">08:30</span
+                  ><span class="show"
+                    >Mensagem do Dia
+                    <small>(Pe. Antônio Guilherme)</small></span
+                  >
+                </li>
+                <li>
+                  <span class="time">09:00</span
+                  ><span class="show">Bom Dia Litoral</span>
+                </li>
+                <li>
+                  <span class="time">12:00</span
+                  ><span class="show">Litoral Notícias</span>
+                </li>
+                <li>
+                  <span class="time">13:00</span
+                  ><span class="show">Flash Music</span>
+                </li>
+                <li>
+                  <span class="time">14:00</span
+                  ><span class="show">Conexão Litoral</span>
+                </li>
+                <li>
+                  <span class="time">16:00</span
+                  ><span class="show">Litoral no Forró</span>
+                </li>
+                <li>
+                  <span class="time">18:00</span
+                  ><span class="show">Um Culto no seu lar</span>
+                </li>
+                <li>
+                  <span class="time">19:00</span
+                  ><span class="show">A Voz do Brasil</span>
+                </li>
+                <li>
+                  <span class="time">20:00</span
+                  ><span class="show">Super Noite Litoral</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="schedule-day-card">
+              <div class="card-header">
+                <i class="fas fa-calendar-day"></i>
+                <h3>Sábado</h3>
+              </div>
+              <ul class="schedule-list">
+                <li>
+                  <span class="time">00:00</span
+                  ><span class="show">Madrugada Litoral</span>
+                </li>
+                <li>
+                  <span class="time">04:00</span
+                  ><span class="show">Litoral no Forró</span>
+                </li>
+                <li>
+                  <span class="time">07:00</span
+                  ><span class="show">Flash Música</span>
+                </li>
+                <li>
+                  <span class="time">08:00</span
+                  ><span class="show">Bom Dia Litoral</span>
+                </li>
+                <li>
+                  <span class="time">12:00</span
+                  ><span class="show">A Hora do Rossi</span>
+                </li>
+                <li>
+                  <span class="time">13:00</span
+                  ><span class="show">Conexão Litoral</span>
+                </li>
+                <li>
+                  <span class="time">16:00</span
+                  ><span class="show">Litoral no Forró</span>
+                </li>
+                <li>
+                  <span class="time">20:00</span
+                  ><span class="show">Super Noite Litoral</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="schedule-day-card">
+              <div class="card-header">
+                <i class="fas fa-church"></i>
+                <h3>Domingo</h3>
+              </div>
+              <ul class="schedule-list">
+                <li>
+                  <span class="time">00:00</span
+                  ><span class="show">Madrugada Litoral</span>
+                </li>
+                <li>
+                  <span class="time">07:00</span
+                  ><span class="show">Programa do Rei</span>
+                </li>
+                <li>
+                  <span class="time">08:00</span
+                  ><span class="show">Domingo Musical</span>
+                </li>
+                <li>
+                  <span class="time">12:00</span
+                  ><span class="show">Bregão de Domingo</span>
+                </li>
+                <li>
+                  <span class="time">14:00</span
+                  ><span class="show">Domingo Musical</span>
+                </li>
+                <li>
+                  <span class="time">20:00</span
+                  ><span class="show">Super Noite Litoral</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="noticias">
+      <div
+        class="news-banner"
+        style="background-image: url(&quot;/static/img/NOTICIAS.png&quot;)"
+      >
+        <div class="overlay-dark"></div>
+        <div class="container banner-content">
+          <span class="category">Fique por dentro</span>
+          <h2 class="title-schedule">NOTÍCIAS</h2>
+          <p>Informação com credibilidade e rapidez.</p>
+        </div>
+      </div>
+
+      <div class="news-content section-padding">
+        <div class="container">
+          <div class="section-header-inline">
+            <h2>Últimas Atualizações de Pernambuco</h2>
+            <a
+              href="https://news.google.com/search?q=Pernambuco"
+              target="_blank"
+              class="btn-more"
+            >
+              Ver Tudo <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+
+          <div class="news-grid" id="news-feed">
+            <p style="text-align: center; grid-column: 1/-1; padding: 40px">
+              <i class="fas fa-spinner fa-spin"></i> Buscando notícias de
+              Pernambuco...
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer id="contato">
+      <div class="footer-grid container">
+        <div class="footer-col">
+          <img
+            src="/static/img/brand_litoralfm96.png"
+            class="footer-logo"
+            alt="Litoral FM"
+          />
+          <p>
+            Sua companhia diária com a melhor música e informação de Pernambuco.
+          </p>
+          <div class="cnpj-tag">CNPJ: 09.028.374/0001-90</div>
+        </div>
+
+     <div class="footer-col">
+  ''<h4>Atendimento</h4>
+  <ul class="contact-list">
+    <li>
+      <i class="fab fa-whatsapp"></i> 
+      <a href="https://wa.me/5581993883306" target="_blank" style="color: inherit; text-decoration: none;">(81) 9.9388-3306</a>
+    </li>
+    
+    <li>
+      <i class="fas fa-envelope"></i> 
+      <a href="mailto:comercial@litoralfm96.com.br" style="color: inherit; text-decoration: none;">comercial@litoralfm96.com.br</a>
+    </li>
+
+    <li>
+      <i class="fas fa-envelope-open-text"></i> 
+      <a href="mailto:litoralfm96@hotmail.com" style="color: inherit; text-decoration: none;">litoral.fm.96@hotmail.com</a>
+    </li>
+  </ul>
+</div>
+
+        <div class="footer-col">
+          <h4>Endereço</h4>
+          <p>
+            R. Napoleão Correia Resende, 96<br />
+            Alto da Rodoviária, Lot. Santa Marta<br />
+            Barreiros - PE | CEP: 55560-000
+          </p>
+          <strong class="caixa-postal">Caixa Postal: 15</strong>
+        </div>
+
+        <div class="footer-col">
+          <h4>Conecte-se</h4>
+          <div class="social-icons">
+            <a
+              href="https://www.instagram.com/radiolitoralbarreiros/"
+              target="_blank"
+              ><i class="fab fa-instagram"></i
+            ></a>
+            <a
+              href="https://www.facebook.com/radiolitoralbarreiros/"
+              target="_blank"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a
+              href="https://x.com/litoralfm96"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="https://www.youtube.com/@radiolitoralbarreiros"
+              target="_blank"
+              ><i class="fab fa-youtube"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 Rádio Litoral FM | Desenvolvido com
+          <i class="fas fa-code" style="color: var(--accent-blue)"></i> por
+          <strong>Lucas Pedro</strong>
+        </p>
+      </div>
+    </footer>
+    <a
+      href="https://wa.me/5581993883306"
+      class="whatsapp-btn-premium"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <div class="pulse-ring"></div>
+      <i class="fab fa-whatsapp"></i>
+      <span class="badge-online"></span>
+    </a>
+
+    <script src="/static/js/script.js"></script>
+  </body>
+</html>

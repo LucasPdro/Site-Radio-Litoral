@@ -1,0 +1,142 @@
+/* --- Seção Notícias (Estilo Separado) --- */
+
+/* --- Seção Notícias (Estilo Corrigido para imagem estática) --- */
+/* --- Seção Notícias (Igual à Programação) --- */
+
+.news-banner {
+  height: 45vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* Certifique-se de que esta linha está exatamente assim: */
+  background-attachment: fixed;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  color: white;
+  /* Adicione essa linha abaixo para garantir que o efeito funcione em Chrome/Safari */
+  -webkit-background-size: cover;
+}
+
+/* Garanta que o overlay não esteja quebrando o efeito */
+.news-banner .overlay-dark {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5); /* Ajuste a opacidade se precisar */
+  z-index: 1;
+}
+
+.news-banner .banner-content {
+  position: relative;
+  z-index: 2;
+  padding-left: 8%;
+}
+
+/* ... demais classes ... */
+
+.section-header-inline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.section-header-inline h2 {
+  color: var(--primary-blue);
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.btn-more {
+  text-decoration: none;
+  color: var(--accent-blue);
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-more:hover {
+  color: var(--primary-blue);
+  padding-right: 5px;
+}
+
+/* Cards de Notícias Otimizados */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.news-card {
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  border: 1px solid #f0f0f0;
+}
+
+.news-img {
+  height: 240px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.news-date {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: var(--accent-blue);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.news-body {
+  padding: 25px;
+}
+
+.news-body h3 {
+  font-size: 1.4rem;
+  color: var(--primary-blue);
+  margin: 10px 0;
+  line-height: 1.3;
+}
+
+.news-body p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.read-more {
+  text-decoration: none;
+  color: var(--primary-blue);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+
+.read-more:hover {
+  color: var(--accent-blue);
+}
+
+/* Responsividade Notícias */
+@media (max-width: 768px) {
+  .news-banner {
+    height: 35vh;
+  }
+  .news-grid {
+    grid-template-columns: 1fr;
+  }
+}

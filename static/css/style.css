@@ -1,0 +1,545 @@
+:root {
+  --primary-blue: #001f3f; /* Azul Oxford */
+  --accent-blue: #00d2ff; /* Azul Turquesa */
+  --royal-blue: #0056b3; /* Azul Royal */
+  --bg-light: #f8f9fa;
+  --text-white: #ffffff;
+  --glass-bg: rgba(0, 31, 63, 0.8);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg-light);
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* --- Navbar Fixed & Glassmorphism --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 8%;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 9999;
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s ease;
+}
+
+.logo img {
+  width: 90px;
+  transition: 0.3s;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--accent-blue);
+}
+
+/* Limpeza e Estilo Circular dos Ícones Sociais (Estilo App) */
+.social-header a.social-icon {
+  text-decoration: none !important;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  /* Tamanho do círculo */
+  width: 42px; 
+  height: 42px;
+  
+  /* Borda Circular Branca (Igual ao App) */
+  border: 3px solid rgba(255, 255, 255, 0.8) !important; 
+  border-radius: 50%;
+  
+  /* Fundo levemente escuro para dar contraste sobre o azul */
+  background: rgba(0, 0, 0, 0.1); 
+  
+  margin: 0 8px;
+  transition: all 0.3s ease;
+}
+
+/* Ajuste do ícone (tamanho e cor) */
+.social-header a.social-icon i {
+  color: #ffffff !important;
+  font-size: 15px;
+  text-decoration: none !important;
+}
+
+/* Efeito Hover Profissional */
+.social-header a.social-icon:hover {
+  transform: translateY(-3px);
+  background: var(--accent-blue);
+  border-color: var(--accent-blue) !important;
+  box-shadow: 0 0 15px rgba(0, 210, 255, 0.4);
+}
+/* --- Hero Section (Modificado para Título Dinâmico) --- */
+.hero {
+    height: 100vh !important;
+    /* Forçamos a imagem e a posição no topo */
+    background-image: url("/static/img/Banner-Principal---Litoral-fm.jpg.jpeg") !important;
+    background-position: center 100px !important; /* Teste com 100px para ver ela descer bem */
+    background-size: cover !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+    
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+    position: relative;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0.3)
+  );
+}
+
+.hero-content {
+  position: relative;
+  color: white;
+  z-index: 10;
+  max-width: 800px; /* Aumentado levemente para nomes de programas longos */
+}
+
+/* ID específico para a troca via JS */
+#programacao-atual {
+  font-size: clamp(2.5rem, 8vw, 4.5rem); /* Fonte responsiva */
+  line-height: 1.1;
+  margin: 15px 0;
+  font-weight: 800;
+  text-transform: uppercase;
+  transition: opacity 0.5s ease; /* Efeito suave na troca */
+}
+
+/* Estilo do Badge e Ícone animado */
+.badge {
+  background: var(--accent-blue);
+  color: var(--primary-blue);
+  padding: 8px 20px;
+  border-radius: 30px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 4px 15px rgba(0, 210, 255, 0.3);
+}
+
+.badge i {
+  animation: pulse-tower 1.5s infinite;
+}
+
+@keyframes pulse-tower {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* --- Player Card --- */
+.main-player-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 25px;
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-top: 40px;
+  width: fit-content;
+}
+
+.play-btn {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: none;
+  background: var(--accent-blue);
+  color: white;
+  font-size: 1.6rem;
+  cursor: pointer;
+  box-shadow: 0 0 25px rgba(0, 210, 255, 0.5);
+  transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.play-btn:hover {
+  transform: scale(1.15);
+  background: white;
+  color: var(--royal-blue);
+}
+
+.player-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.wave-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 35px;
+}
+
+.stroke {
+  background: var(--accent-blue);
+  width: 4px;
+  height: 5px;
+  border-radius: 50px;
+}
+
+.volume-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  opacity: 0.8;
+}
+
+.volume-slider {
+  accent-color: var(--accent-blue);
+  cursor: pointer;
+}
+
+/* --- Classes de Estrutura Comuns --- */
+.section-padding {
+  padding: 80px 8%;
+}
+
+.category {
+  color: var(--accent-blue);
+  font-weight: 700;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* --- Footer --- */
+footer {
+  background: var(--primary-blue);
+  color: rgba(255, 255, 255, 0.8);
+  padding: 80px 8% 30px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-col h4 {
+  color: white;
+  margin-bottom: 25px;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.caixa-postal{
+  font-size:1px;
+}
+
+.footer-col p {
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
+
+.contact-list {
+  list-style: none;
+}
+
+.contact-list li {
+  margin-bottom: 12px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contact-list i {
+  color: var(--accent-blue);
+  width: 20px;
+}
+
+.cnpj-tag {
+  margin-top: 20px;
+  font-size: 0.75rem;
+  opacity: 0.5;
+}
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px; /* Aumentado para 42px para bater com o padrão */
+  height: 42px;
+  background: rgba(255, 255, 255, 0.1);
+  
+  /* Borda branca fina igual à imagem do app */
+  border: 3px solid rgba(255, 255, 255, 0.8); 
+  border-radius: 50%;
+  
+  color: white;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-right: 10px;
+}
+
+.social-icons a:hover {
+  background: var(--accent-blue);
+  border-color: var(--accent-blue); /* A borda muda junto no hover */
+  transform: translateY(-5px);
+  color: var(--primary-blue);
+  box-shadow: 0 5px 15px rgba(218, 197, 10, 0.3);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding-top: 30px;
+  font-size: 0.8rem;
+}
+
+.footer-bottom strong {
+  color: white;
+}
+
+/* --- Animação Visualizer --- */
+.animate-wave {
+  animation: bounce 0.8s infinite ease-in-out;
+}
+.animate-wave:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.animate-wave:nth-child(3) {
+  animation-delay: 0.2s;
+}
+.animate-wave:nth-child(4) {
+  animation-delay: 0.3s;
+}
+.animate-wave:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    height: 5px;
+  }
+  50% {
+    height: 35px;
+  }
+}
+
+/* Botão Hambúrguer */
+.menu-toggle {
+  display: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10000;
+}
+
+/* Container de largura total */
+.app-download-banner {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  overflow: hidden;
+}
+
+.banner-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.img-app-main {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Camada de Botões Ajustada */
+.app-links-overlay {
+  position: absolute;
+  /* Move para a esquerda, antes do celular da imagem */
+  left: 5.6%;
+  top: 68%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.store-buttons {
+  display: flex;
+  flex-direction: column; /* Um embaixo do outro como você pediu */
+  gap: 10px; /* Espaço entre os botões */
+  align-items: flex-start; /* Alinha os botões à esquerda da coluna */
+}
+
+.store-link img {
+  /* Altura ajustada para não ocupar muito espaço vertical */
+  height: 48px;
+  width: auto;
+  transition: transform 0.2s;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.6));
+}
+
+.store-link:hover img {
+  transform: scale(1.05);
+}
+
+/* Responsividade para Celular (Tablets e Smartphones) */
+@media (max-width: 768px) {
+    
+    /* 1. Troca a imagem de PC pela Vertical no Mobile */
+    .banner-troca {
+        content: url("/static/img/mobile-logo.png");
+        object-fit: cover;
+        width: 100%;
+        height: 600px; /* Ajuste a altura para ficar bom no celular */
+    }
+
+    /* 2. Reposiciona os botões para não sumirem na imagem vertical */
+    .app-links-overlay {
+        left: 50% !important;
+        top: 94% !important; /* Coloca os botões na parte de baixo da moça */
+        transform: translate(-50%, -50%) !important;
+        width: 100%;
+    }
+
+    .store-buttons {
+        flex-direction: row !important; /* Coloca um do lado do outro no mobile */
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 15px;
+    }
+
+    .store-link img {
+        height: 40px !important; /* Tamanho bom para o dedo clicar */
+    }
+}
+
+/* Ajuste fino para telas muito pequenas */
+@media (max-width: 480px) {
+  .app-links-overlay {
+    top: 75%;
+  }
+  .store-link img {
+    height: 30px;
+  }
+}
+
+/* --- Responsividade Completa --- */
+@media (max-width: 992px) {
+  .navbar {
+    padding: 15px 5%;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    height: 100vh;
+    width: 70%;
+    background: var(--primary-blue);
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: 0.5s all ease;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .nav-links.active {
+    right: 0;
+  }
+
+  .nav-links li {
+    margin: 20px 0;
+  }
+
+  .nav-links a {
+    font-size: 1.2rem;
+  }
+
+  #programacao-atual {
+    font-size: 2.5rem; /* Reduzido para mobile */
+  }
+
+  .main-player-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+  /* Reduz o tamanho dos ícones sociais do TOPO no mobile */
+  .social-header a.social-icon {
+    width: 35px;
+    height: 35px;
+    border-width: 2px !important; /* Borda um pouco mais fina para não pesar */
+    margin: 0 4px;
+  }
+
+  .social-header a.social-icon i {
+    font-size: 13px; /* Ícone interno menor */
+  }
+
+  /* Reduz o tamanho dos ícones sociais do RODAPÉ no mobile */
+  .social-icons a {
+    width: 38px;
+    height: 38px;
+    border-width: 2px;
+    margin-right: 8px;
+  }
+}
